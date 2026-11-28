@@ -1,6 +1,6 @@
 # Spatial backflow thresholds
 
-**Candidate research knowledge library — pending human adoption and release authorization.** [中文入口](README.zh-CN.md) · [Full mathematical manuscript](manuscript/MATHEMATICS.md) · [Sources and contribution history](PROVENANCE.md).
+**Public research release v1.** [中文入口](README.zh-CN.md) · [Full mathematical manuscript](manuscript/MATHEMATICS.md) · [Sources and contribution history](PROVENANCE.md).
 
 A fixed, strictly positive transverse spectral band can exhibit negative weighted current. Analytic windows with an exponential moment have infinitely many negative eigenvalues. The ordinary Lorentzian window instead has a unique critical width, exactly one negative eigenvalue below it, and strict positivity on nonzero states at and above it (zero remains a spectral accumulation point, not an eigenstate). For band [1,2] the critical width is strictly between 0.06130239284748823896 and 0.06130239284748823897; for [1,1.1], between 0.01135933879253559910 and 0.01135933879253559911. Finite truncation restores infinitely many negative eigenvalues but their norm has an explicit tail-mass bound. These are results of a mathematical idealization, not measurement or priority claims.
 
@@ -8,4 +8,6 @@ A fixed, strictly positive transverse spectral band can exhibit negative weighte
 
 **Machine entry:** `discovery.json` → `catalog.json` → `objects/` (NI raw SHA-256); `python validate.py` checks the local supported subset, including declared view and hard-dependency closure. New records are not independently reviewed. Private predecessors are identified as historical provenance, not claimed to be a publicly available audit closure. Existing independent-session reviews accepted five exact predecessor targets for mathematical correctness within scope; novelty is unestablished and applicability restricted. The new declared view records pending adoption, not a replayed policy or a scientific approval. No institution or external peer review is implied.
 
-Proposed licensing (not effective until approved): CC BY 4.0 for newly prepared text/data, MIT for newly prepared code. Do not treat this candidate as permission to redistribute.
+See the license page for the terms that apply to the new text, data and code.
+
+[Licenses and attribution](LICENSE.md) · [Exchange profile 0.1.1](https://github.com/YBrighter/ai-native-science/blob/b2d272e542e596943b98a47acef6cf85dea1818a/profile-0.1.1-rc.md) · [Discovery](discovery.json) · [Catalog](catalog.json). The archived candidate policy and rights statements retain their original bytes.
