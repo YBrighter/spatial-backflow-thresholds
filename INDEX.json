@@ -1,0 +1,15 @@
+{
+  "G2": "ni:///sha-256;24LAkHlIek2DKugviWcW7TKSk6K6WPGEhHtZ7uEEhw8",
+  "L2": "ni:///sha-256;7WlozZ8FEigxkLW9eeqtTEHkyv2HIkB-D94IZjCbFjs",
+  "M2": "ni:///sha-256;LZgG6HKqs1efOK85jFCzuoKEM8Z_OEuFqRbBBZaGFYA",
+  "candidate-policy": "ni:///sha-256;I7F_DDxzKia4L7tx1tGJc6hnGuKtUYUhuxydnsp7GIM",
+  "candidate-view": "ni:///sha-256;IBRkchemCCuLCOJ6uYXrEThd1QZb9DWeiYkey7PC4TA",
+  "manuscript": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+  "provenance": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+  "reproduction-evidence": "ni:///sha-256;-EkFwwJf_mKYMMgA5l_ECIa3gxHRZxuxzkIadqozqCI",
+  "reproduction-method": "ni:///sha-256;k5LtHt4p406bZPR6PVxa99e-3IlGsBB7k7fZniLqLvw",
+  "rights": "ni:///sha-256;cE_BILI-zKdkF15a3tUd_2yG9TkOHQmixjvagjb9nHE",
+  "root-certificate": "ni:///sha-256;yczAqdIAhv_Ziq9iqryY78t3Nacses58SUmZAneeAp8",
+  "truncation": "ni:///sha-256;M9mBTW1ueYbq-1o8WTxxqu6dKI57-X-HUyZIq-9F8tI",
+  "work-receipt": "ni:///sha-256;lav7yXCD3ZS3blCSYaHKB57dR4p0ePkdEijqDWpmi4o"
+}

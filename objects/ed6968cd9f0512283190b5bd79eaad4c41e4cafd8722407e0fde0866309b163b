@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;3blcDP0RxdRPglBDenqYYTJz043zCpji74wwavGwt34",
+    "mediaType": "text/markdown",
+    "scope": "Section 3: sigma>0, unique sigma_c in (0,1/(2a)); one negative eigenvalue below, strictly positive quadratic form at/above, no zero eigenvector or positive gap; squared response necessary condition only.",
+    "source": {
+      "access": "available",
+      "locator": "claims/L2.md"
+    },
+    "title": "Ordinary Lorentzian unique critical width"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;3blcDP0RxdRPglBDenqYYTJz043zCpji74wwavGwt34",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "record"
+    }
+  ]
+}

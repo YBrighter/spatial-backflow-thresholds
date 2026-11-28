@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;8DFF-swj6DMhuX27Ec6JDRWLt4ZBpixrOL-Iahi9OTI",
+    "mediaType": "text/markdown",
+    "scope": "Section 5: sigma>=sigma_c, every finite T>0; infinitely many negatives with norm bound D min(2 tau,tau/(1-tau)); nonsharp, not a detectability claim.",
+    "source": {
+      "access": "available",
+      "locator": "claims/truncation.md"
+    },
+    "title": "Finite truncation singular inertia and explicit norm bound"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;8DFF-swj6DMhuX27Ec6JDRWLt4ZBpixrOL-Iahi9OTI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "record"
+    }
+  ]
+}

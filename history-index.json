@@ -1,0 +1,117 @@
+{
+  "scope": "Private original identifiers, soft historical provenance only. New candidate has no migrated review or adoption.",
+  "contributions": {
+    "S11": "initial model and G/L arguments",
+    "R11": "independent G/L proofs, Riccati, Gaussian witness and attribution",
+    "A11": "scope correction, exact certificates, truncation",
+    "V11": "independent five-target four-dimension review and arithmetic",
+    "W01": "prior-source targeted verification"
+  },
+  "historical_targets": {
+    "model-v2": {
+      "a11_exact_target": "ni:///sha-256;hCY9w9VurpQSVsY9wjyDp-q2zs3ckmeiSL8KvobNPLY",
+      "v11_historical_reviews": {
+        "correctness": {
+          "ni": "ni:///sha-256;BJo4rVuYpppnFVGrGNO7OQ9CQPavykQivAvr-P6inyw",
+          "outcome": "accept"
+        },
+        "provenance": {
+          "ni": "ni:///sha-256;6eCY_kpn8cs4PZkTxiCvuVpPdR7lV7SiptZ7Hrvz-TU",
+          "outcome": "accept"
+        },
+        "applicability": {
+          "ni": "ni:///sha-256;jXkXwnWjXEaa64nvN9gEL6G75y2T_v84lq-FQ-0GR8k",
+          "outcome": "partial"
+        },
+        "novelty": {
+          "ni": "ni:///sha-256;cf6ntItw2GxREALioaXw-fYc4EQqTete3YPQxyCRu7E",
+          "outcome": "out-of-scope"
+        }
+      }
+    },
+    "G-v2": {
+      "a11_exact_target": "ni:///sha-256;tRc20kdwF3yNHxnEDq1WAn6oMwDT928CNZN3Sk_ZRXw",
+      "v11_historical_reviews": {
+        "correctness": {
+          "ni": "ni:///sha-256;6_1cO93F45quAYyLswhscBlzYcpzXPzhsJ0_UHXTxu8",
+          "outcome": "accept"
+        },
+        "provenance": {
+          "ni": "ni:///sha-256;7d1KdEGq5OfZRubbwASwlE8-3uHO7UGUEkOCY89voic",
+          "outcome": "partial"
+        },
+        "applicability": {
+          "ni": "ni:///sha-256;xkvSC9emMA-H8Mbu0NkvlrkNAOdrjHlVN_PB0ntjxvI",
+          "outcome": "partial"
+        },
+        "novelty": {
+          "ni": "ni:///sha-256;JRlBzhoqgmN10d0HdXjrpm4uPcjc2vMrgsh99MrsUVI",
+          "outcome": "partial"
+        }
+      }
+    },
+    "L-v2": {
+      "a11_exact_target": "ni:///sha-256;8ZXUNZlTrng7sgwfda5saWsncDi-HmmCtTQNs5oMUGU",
+      "v11_historical_reviews": {
+        "correctness": {
+          "ni": "ni:///sha-256;zIBi7_TZpg2eCD6Fvch7B5-fxE56DdiwMlY-n4KufGA",
+          "outcome": "accept"
+        },
+        "provenance": {
+          "ni": "ni:///sha-256;Dk4JjUBBg78OBLgFfAcCbv16349XJaZfDS1jpeRbSo4",
+          "outcome": "partial"
+        },
+        "applicability": {
+          "ni": "ni:///sha-256;fVWtXArzWh5GkoybG2U87TnKa6-fMOAQ3gB0AR7tb1c",
+          "outcome": "partial"
+        },
+        "novelty": {
+          "ni": "ni:///sha-256;2oglP9X8cuzobxHs2U-WEa77podampE4LcL87073zWg",
+          "outcome": "partial"
+        }
+      }
+    },
+    "root-certificate": {
+      "a11_exact_target": "ni:///sha-256;Wk0bfADv8kTGiY-UFHEMhvYXV7I3mTO5ValbbKvSsZo",
+      "v11_historical_reviews": {
+        "correctness": {
+          "ni": "ni:///sha-256;IqKdVZs7-wrRQoszQH3K-Ghrd2dCcn1rMR2yeOMGo8w",
+          "outcome": "accept"
+        },
+        "provenance": {
+          "ni": "ni:///sha-256;sXrNXD63Z31C8z3rFGdqnlrY3tugTQl291xeBzEYFMw",
+          "outcome": "accept"
+        },
+        "applicability": {
+          "ni": "ni:///sha-256;CD-9t6pr01AcXC7O6Kty5DQlnNczD8Edz5Rvk5Bo4h4",
+          "outcome": "accept"
+        },
+        "novelty": {
+          "ni": "ni:///sha-256;PDaR28vhDotUsPITdssMm4Wj90jGxSfTkVmOMRbc_Ac",
+          "outcome": "insufficient"
+        }
+      }
+    },
+    "truncation": {
+      "a11_exact_target": "ni:///sha-256;yncSUD7cmcKZPKr7Jrr69couwGwW0s4S2oSH9hri2TM",
+      "v11_historical_reviews": {
+        "correctness": {
+          "ni": "ni:///sha-256;bGqtzH9AZItp1prr9qjYryC0RJ9TiMbCztnHLHEvtN8",
+          "outcome": "accept"
+        },
+        "provenance": {
+          "ni": "ni:///sha-256;e06jTDoOipEqF7uWXM_xZaOxNRUuXQTypVSHGCrCXwU",
+          "outcome": "accept"
+        },
+        "applicability": {
+          "ni": "ni:///sha-256;RQz07aVX87xZchHFxWYdk8xFrBt4WEeX1P8Fdk3yEe4",
+          "outcome": "partial"
+        },
+        "novelty": {
+          "ni": "ni:///sha-256;bRPFMz3yHbCO0uCBT6Zk0B1uQyh1Ou4xYKnxkHXxDHw",
+          "outcome": "insufficient"
+        }
+      }
+    }
+  }
+}

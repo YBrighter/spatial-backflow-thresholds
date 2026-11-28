@@ -1,0 +1,68 @@
+{
+  "body": {
+    "mode": "declared",
+    "policy": "ni:///sha-256;I7F_DDxzKia4L7tx1tGJc6hnGuKtUYUhuxydnsp7GIM",
+    "snapshot": [
+      "ni:///sha-256;LZgG6HKqs1efOK85jFCzuoKEM8Z_OEuFqRbBBZaGFYA",
+      "ni:///sha-256;24LAkHlIek2DKugviWcW7TKSk6K6WPGEhHtZ7uEEhw8",
+      "ni:///sha-256;7WlozZ8FEigxkLW9eeqtTEHkyv2HIkB-D94IZjCbFjs",
+      "ni:///sha-256;yczAqdIAhv_Ziq9iqryY78t3Nacses58SUmZAneeAp8",
+      "ni:///sha-256;M9mBTW1ueYbq-1o8WTxxqu6dKI57-X-HUyZIq-9F8tI"
+    ],
+    "states": [
+      {
+        "reason": "New editorial NI; adoption and public release not authorized; historical review is not transferred.",
+        "state": "candidate",
+        "target": "ni:///sha-256;LZgG6HKqs1efOK85jFCzuoKEM8Z_OEuFqRbBBZaGFYA"
+      },
+      {
+        "reason": "New editorial NI; adoption and public release not authorized; historical review is not transferred.",
+        "state": "candidate",
+        "target": "ni:///sha-256;24LAkHlIek2DKugviWcW7TKSk6K6WPGEhHtZ7uEEhw8"
+      },
+      {
+        "reason": "New editorial NI; adoption and public release not authorized; historical review is not transferred.",
+        "state": "candidate",
+        "target": "ni:///sha-256;7WlozZ8FEigxkLW9eeqtTEHkyv2HIkB-D94IZjCbFjs"
+      },
+      {
+        "reason": "New editorial NI; adoption and public release not authorized; historical review is not transferred.",
+        "state": "candidate",
+        "target": "ni:///sha-256;yczAqdIAhv_Ziq9iqryY78t3Nacses58SUmZAneeAp8"
+      },
+      {
+        "reason": "New editorial NI; adoption and public release not authorized; historical review is not transferred.",
+        "state": "candidate",
+        "target": "ni:///sha-256;M9mBTW1ueYbq-1o8WTxxqu6dKI57-X-HUyZIq-9F8tI"
+      }
+    ]
+  },
+  "kind": "view",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;I7F_DDxzKia4L7tx1tGJc6hnGuKtUYUhuxydnsp7GIM",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;LZgG6HKqs1efOK85jFCzuoKEM8Z_OEuFqRbBBZaGFYA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;24LAkHlIek2DKugviWcW7TKSk6K6WPGEhHtZ7uEEhw8",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;7WlozZ8FEigxkLW9eeqtTEHkyv2HIkB-D94IZjCbFjs",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;yczAqdIAhv_Ziq9iqryY78t3Nacses58SUmZAneeAp8",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;M9mBTW1ueYbq-1o8WTxxqu6dKI57-X-HUyZIq-9F8tI",
+      "kind": "record"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;Y4_JZe3lDYNPveC-ROCmVkL5K2PyRJT-Gc97Zo4BA1I",
+    "mediaType": "text/markdown",
+    "scope": "Historical attribution; not a new literature audit or public historical review closure",
+    "source": {
+      "access": "available",
+      "locator": "PROVENANCE.md"
+    },
+    "title": "Sources, contribution and known limitations"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;Y4_JZe3lDYNPveC-ROCmVkL5K2PyRJT-Gc97Zo4BA1I",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;O3EianFLcw_raNT8NwuivtQRcf-3DFug5rbhcLYlSVk",
+      "kind": "bytes"
+    }
+  ]
+}

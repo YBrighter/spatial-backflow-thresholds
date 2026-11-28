@@ -1,0 +1,10 @@
+{
+  "catalogs": [
+    {
+      "path": "catalog.json",
+      "purpose": "New self-contained editorial candidate, no old private closure",
+      "sha256": "d7f0678f19c2c59f455bdd4e34e4a6664065922dbb3c52f3ee2cde936535e978"
+    }
+  ],
+  "layout": "ans-local-discovery/0.1"
+}

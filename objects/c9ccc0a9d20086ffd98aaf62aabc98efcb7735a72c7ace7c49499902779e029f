@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;d9Hm-nS8NwejURg4Px8YgzuTTzp6HfG6F9wuJQSs7GU",
+    "mediaType": "text/markdown",
+    "scope": "Section 4: exact rational residual criterion and two fixed brackets with width 10^-20, no floating-point signs.",
+    "source": {
+      "access": "available",
+      "locator": "claims/root-certificate.md"
+    },
+    "title": "Two strict rational critical-root enclosures"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;d9Hm-nS8NwejURg4Px8YgzuTTzp6HfG6F9wuJQSs7GU",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;-EkFwwJf_mKYMMgA5l_ECIa3gxHRZxuxzkIadqozqCI",
+      "kind": "record"
+    }
+  ]
+}

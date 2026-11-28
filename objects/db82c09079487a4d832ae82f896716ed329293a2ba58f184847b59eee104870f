@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;iGagJysY4KrGXD33jTh4XSDXQ6MWOpNRnwSKr5lVCfk",
+    "mediaType": "text/markdown",
+    "scope": "Section 2: fixed separated band, nonzero nonnegative window with exponential moment; Gaussian monochromatic tests iff sigma*a>=1/2, strictly negative three-band witness and nonsharp bounds.",
+    "source": {
+      "access": "available",
+      "locator": "claims/G2.md"
+    },
+    "title": "Analytic response infinite negative index and Gaussian witness"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;iGagJysY4KrGXD33jTh4XSDXQ6MWOpNRnwSKr5lVCfk",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;-EkFwwJf_mKYMMgA5l_ECIa3gxHRZxuxzkIadqozqCI",
+      "kind": "record"
+    }
+  ]
+}

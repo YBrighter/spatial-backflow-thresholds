@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;hbH0qZX4DT4UPb9BKvon5qgpg8q_JnARFYMuR_4CjyA",
+    "mediaType": "text/markdown",
+    "scope": "Fixed 0<a<b, scalar and scoped positive-mu lossless TE; M2/G2/L2/certificate/truncation; no experimental or priority conclusion",
+    "source": {
+      "access": "available",
+      "locator": "manuscript/MATHEMATICS.md"
+    },
+    "title": "Spatial backflow: full mathematical candidate"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;hbH0qZX4DT4UPb9BKvon5qgpg8q_JnARFYMuR_4CjyA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;cE_BILI-zKdkF15a3tUd_2yG9TkOHQmixjvagjb9nHE",
+      "kind": "record"
+    }
+  ]
+}

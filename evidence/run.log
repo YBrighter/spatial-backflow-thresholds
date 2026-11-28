@@ -1,0 +1,8 @@
+band [1,2], sigma=0.06130239284748823896: outward numerator /10^24 (-15131, -15130), exact sign PASS
+band [1,2], sigma=0.06130239284748823897: outward numerator /10^24 (5824, 5825), exact sign PASS
+OPEN ROOT BRACKET 0.06130239284748823896 < sigma_c < 0.06130239284748823897
+band [1,1.1], sigma=0.01135933879253559910: outward numerator /10^24 (-14276, -14275), exact sign PASS
+band [1,1.1], sigma=0.01135933879253559911: outward numerator /10^24 (5746, 5747), exact sign PASS
+OPEN ROOT BRACKET 0.01135933879253559910 < sigma_c < 0.01135933879253559911
+Gaussian three-band: norm²=65769/4; rectangle error=3481/2000000; strict rational negativity PASS
+PASS four exact endpoint enclosures and Gaussian witness; no floating-point decision

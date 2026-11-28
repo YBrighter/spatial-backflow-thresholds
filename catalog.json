@@ -1,0 +1,192 @@
+{
+  "entry": [
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "asset",
+      "name": "provenance",
+      "title": "Sources, contribution and known limitations"
+    },
+    {
+      "id": "ni:///sha-256;cE_BILI-zKdkF15a3tUd_2yG9TkOHQmixjvagjb9nHE",
+      "kind": "asset",
+      "name": "rights",
+      "title": "Rights and release boundary"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "asset",
+      "name": "manuscript",
+      "title": "Spatial backflow: full mathematical candidate"
+    },
+    {
+      "id": "ni:///sha-256;k5LtHt4p406bZPR6PVxa99e-3IlGsBB7k7fZniLqLvw",
+      "kind": "method",
+      "name": "reproduction-method",
+      "title": "Repeat inherited rational certificates"
+    },
+    {
+      "id": "ni:///sha-256;-EkFwwJf_mKYMMgA5l_ECIa3gxHRZxuxzkIadqozqCI",
+      "kind": "asset",
+      "name": "reproduction-evidence",
+      "title": "P11 actual packaging reproduction log"
+    },
+    {
+      "id": "ni:///sha-256;lav7yXCD3ZS3blCSYaHKB57dR4p0ePkdEijqDWpmi4o",
+      "kind": "asset",
+      "name": "work-receipt",
+      "title": "Editorial assembly receipt"
+    },
+    {
+      "id": "ni:///sha-256;I7F_DDxzKia4L7tx1tGJc6hnGuKtUYUhuxydnsp7GIM",
+      "kind": "asset",
+      "name": "candidate-policy",
+      "title": "Local declaration of pending adoption"
+    },
+    {
+      "id": "ni:///sha-256;LZgG6HKqs1efOK85jFCzuoKEM8Z_OEuFqRbBBZaGFYA",
+      "kind": "asset",
+      "name": "M2",
+      "title": "Corrected positive-band scalar and ideal TE model"
+    },
+    {
+      "id": "ni:///sha-256;24LAkHlIek2DKugviWcW7TKSk6K6WPGEhHtZ7uEEhw8",
+      "kind": "asset",
+      "name": "G2",
+      "title": "Analytic response infinite negative index and Gaussian witness"
+    },
+    {
+      "id": "ni:///sha-256;7WlozZ8FEigxkLW9eeqtTEHkyv2HIkB-D94IZjCbFjs",
+      "kind": "asset",
+      "name": "L2",
+      "title": "Ordinary Lorentzian unique critical width"
+    },
+    {
+      "id": "ni:///sha-256;yczAqdIAhv_Ziq9iqryY78t3Nacses58SUmZAneeAp8",
+      "kind": "asset",
+      "name": "root-certificate",
+      "title": "Two strict rational critical-root enclosures"
+    },
+    {
+      "id": "ni:///sha-256;M9mBTW1ueYbq-1o8WTxxqu6dKI57-X-HUyZIq-9F8tI",
+      "kind": "asset",
+      "name": "truncation",
+      "title": "Finite truncation singular inertia and explicit norm bound"
+    },
+    {
+      "id": "ni:///sha-256;IBRkchemCCuLCOJ6uYXrEThd1QZb9DWeiYkey7PC4TA",
+      "kind": "view",
+      "name": "candidate-view",
+      "title": "candidate-view"
+    }
+  ],
+  "locators": {
+    "ni:///sha-256;-EkFwwJf_mKYMMgA5l_ECIa3gxHRZxuxzkIadqozqCI": {
+      "kind": "record",
+      "path": "objects/f84905c3025ffe629830c800e65fc40886b78311d1671bb1ce421a76aa33a822"
+    },
+    "ni:///sha-256;1dFuXa6VAwNhnqd3HOsUc2pSCGO2AoOt1cOT2N62tLA": {
+      "kind": "bytes",
+      "path": "objects/d5d16e5dae950303619ea7771ceb14736a520863b60283add5c393d8deb6b4b0"
+    },
+    "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs": {
+      "kind": "record",
+      "path": "objects/db70c8d7118a6844b461623069d8148c2c3947ffc7e17f9ba87ded1f673f047b"
+    },
+    "ni:///sha-256;24LAkHlIek2DKugviWcW7TKSk6K6WPGEhHtZ7uEEhw8": {
+      "kind": "record",
+      "path": "objects/db82c09079487a4d832ae82f896716ed329293a2ba58f184847b59eee104870f"
+    },
+    "ni:///sha-256;3blcDP0RxdRPglBDenqYYTJz043zCpji74wwavGwt34": {
+      "kind": "bytes",
+      "path": "objects/ddb95c0cfd11c5d44f8250437a7a98613273d38df30a98e2ef8c306af1b0b77e"
+    },
+    "ni:///sha-256;7CLYepi117_KhcA1In8Ter8DLd7TSBzj8EzG8XbIZ6E": {
+      "kind": "bytes",
+      "path": "objects/ec22d87a98b5d7bfca85c035227f137abf032dded3481ce3f04cc6f176c867a1"
+    },
+    "ni:///sha-256;7WlozZ8FEigxkLW9eeqtTEHkyv2HIkB-D94IZjCbFjs": {
+      "kind": "record",
+      "path": "objects/ed6968cd9f0512283190b5bd79eaad4c41e4cafd8722407e0fde0866309b163b"
+    },
+    "ni:///sha-256;8DFF-swj6DMhuX27Ec6JDRWLt4ZBpixrOL-Iahi9OTI": {
+      "kind": "bytes",
+      "path": "objects/f03145facc23e83321b97dbb11ce890d158bb78641a62c6b38bf886a18bd3932"
+    },
+    "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ": {
+      "kind": "record",
+      "path": "objects/02e32cba928c4d4066a2fe119a27c348f2eebf83c3c512dc4a005488a88774c4"
+    },
+    "ni:///sha-256;CeU-v9wD583oso1q0Mqkvc03HeiRkBJ4BDfh-_Q6oK0": {
+      "kind": "bytes",
+      "path": "objects/09e53ebfdc03e7cde8b28d6ad0caa4bdcd371de8919012780437e1fbf43aa0ad"
+    },
+    "ni:///sha-256;I7F_DDxzKia4L7tx1tGJc6hnGuKtUYUhuxydnsp7GIM": {
+      "kind": "record",
+      "path": "objects/23b17f0c3c732a26b82fbb71d6d18973a8671ae2ad518521bb1c9d9eca7b1883"
+    },
+    "ni:///sha-256;IBRkchemCCuLCOJ6uYXrEThd1QZb9DWeiYkey7PC4TA": {
+      "kind": "record",
+      "path": "objects/2014647217a6082b8b08e27ab985eb11385dd5065bf4359e89891ecbb3c2e130"
+    },
+    "ni:///sha-256;LZgG6HKqs1efOK85jFCzuoKEM8Z_OEuFqRbBBZaGFYA": {
+      "kind": "record",
+      "path": "objects/2d9806e872aab3579f38af398c50b3ba828433c67f384b85a916c10596861580"
+    },
+    "ni:///sha-256;M9mBTW1ueYbq-1o8WTxxqu6dKI57-X-HUyZIq-9F8tI": {
+      "kind": "record",
+      "path": "objects/33d9814d6d6e7986eafb5a3c593c71aaee9d288e7bf97f87532648abef45f2d2"
+    },
+    "ni:///sha-256;O3EianFLcw_raNT8NwuivtQRcf-3DFug5rbhcLYlSVk": {
+      "kind": "bytes",
+      "path": "objects/3b71226a714b730feb68d4fc370ba2bed41171ffb70c5ba0e6b6e170b6254959"
+    },
+    "ni:///sha-256;U4KlOcwYrURLIdiIw-GOQnJBBUc-IXFJO-aM4MHs2OI": {
+      "kind": "bytes",
+      "path": "objects/5382a539cc18ad444b21d888c3e18e42724105473e2171493be68ce0c1ecd8e2"
+    },
+    "ni:///sha-256;Y4_JZe3lDYNPveC-ROCmVkL5K2PyRJT-Gc97Zo4BA1I": {
+      "kind": "bytes",
+      "path": "objects/638fc965ede50d834fbde0be44e0a65642f92b63f24494fe19cf7b668e010352"
+    },
+    "ni:///sha-256;cE_BILI-zKdkF15a3tUd_2yG9TkOHQmixjvagjb9nHE": {
+      "kind": "record",
+      "path": "objects/704fc120b23ecca764175e5aded51dff6c86f5390e1d09a2c63bda8236fd9c71"
+    },
+    "ni:///sha-256;d9Hm-nS8NwejURg4Px8YgzuTTzp6HfG6F9wuJQSs7GU": {
+      "kind": "bytes",
+      "path": "objects/77d1e6fa74bc3707a35118383f1f18833b934f3a7a1df1ba17dc2e2504acec65"
+    },
+    "ni:///sha-256;hbH0qZX4DT4UPb9BKvon5qgpg8q_JnARFYMuR_4CjyA": {
+      "kind": "bytes",
+      "path": "objects/85b1f4a995f80d3e143dbf412afa27e6a82983cabf26701115832e47fe028f20"
+    },
+    "ni:///sha-256;iGagJysY4KrGXD33jTh4XSDXQ6MWOpNRnwSKr5lVCfk": {
+      "kind": "bytes",
+      "path": "objects/8866a0272b18e0aac65c3df78d38785d20d743a3163a93519f048aaf995509f9"
+    },
+    "ni:///sha-256;jaOqooMTY-3tVfMe7gPm3AFzvl8vy_uL41SiiTxNDPU": {
+      "kind": "bytes",
+      "path": "objects/8da3aaa2831363eded55f31eee03e6dc0173be5f2fcbfb8be354a2893c4d0cf5"
+    },
+    "ni:///sha-256;k5LtHt4p406bZPR6PVxa99e-3IlGsBB7k7fZniLqLvw": {
+      "kind": "record",
+      "path": "objects/9392ed1ede29e34e9b64f47a3d5c5af7d7bedc8946b0107b93b7d99e22ea2efc"
+    },
+    "ni:///sha-256;lav7yXCD3ZS3blCSYaHKB57dR4p0ePkdEijqDWpmi4o": {
+      "kind": "record",
+      "path": "objects/95abfbc97083dd94b76e509261a1ca079edd478a7478f91d1228ea0d6a668b8a"
+    },
+    "ni:///sha-256;m_YH0rBprUNA7835U9Ie10ryPdZPT0FzotXsGzcUuTs": {
+      "kind": "bytes",
+      "path": "objects/9bf607d2b069ad4340efcdf953d21ed74af23dd64f4f4173a2d5ec1b3714b93b"
+    },
+    "ni:///sha-256;wih9mpwe9l_8C3oji1qhQ80q5CxGOfP8xZ3q9TTJ9VQ": {
+      "kind": "bytes",
+      "path": "objects/c2287d9a9c1ef65ffc0b7a238b5aa143cd2ae42c4639f3fcc59deaf534c9f554"
+    },
+    "ni:///sha-256;yczAqdIAhv_Ziq9iqryY78t3Nacses58SUmZAneeAp8": {
+      "kind": "record",
+      "path": "objects/c9ccc0a9d20086ffd98aaf62aabc98efcb7735a72c7ace7c49499902779e029f"
+    }
+  }
+}

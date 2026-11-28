@@ -1,0 +1,20 @@
+{
+  "body": {
+    "content": "ni:///sha-256;7CLYepi117_KhcA1In8Ter8DLd7TSBzj8EzG8XbIZ6E",
+    "mediaType": "text/markdown",
+    "scope": "Private candidate; licensing not authorized",
+    "source": {
+      "access": "available",
+      "locator": "RIGHTS.md"
+    },
+    "title": "Rights and release boundary"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;7CLYepi117_KhcA1In8Ter8DLd7TSBzj8EzG8XbIZ6E",
+      "kind": "bytes"
+    }
+  ]
+}

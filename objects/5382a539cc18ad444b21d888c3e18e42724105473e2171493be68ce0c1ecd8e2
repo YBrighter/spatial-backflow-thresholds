@@ -1,0 +1,6 @@
+{
+  "actor": {"name":"P9-P11 editorial assembler", "provider":"OpenAI", "model":"GPT-6.2 (self-reported)", "configuration":null,"deployment":null,"session":null},
+  "activity":"Read exact S11/R11/A11/V11/W01 private source chain; verify transport, snapshots and roles; assemble new mathematical text, reproduce already reviewed arithmetic, screen rights, construct new records and declared view.",
+  "boundaries":"No new scientific investigation, no new literature verification, no independent review of new NI, no adoption, no release. Overall time, model runtime and cost unknown.",
+  "evidence":"evidence/run.log; local validation; external private handoff records actual input and return file identities."
+}

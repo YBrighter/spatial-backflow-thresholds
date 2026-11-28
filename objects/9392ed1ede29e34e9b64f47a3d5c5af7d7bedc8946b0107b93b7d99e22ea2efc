@@ -1,0 +1,29 @@
+{
+  "body": {
+    "capabilities": [
+      "exact rational polynomial integration and residual bounds",
+      "alternating Taylor bounds"
+    ],
+    "input": "fixed reviewed rational parameters from the manuscript",
+    "output": "four exact signs and enclosures and negative witness",
+    "scope": "Fixed two rational brackets and three Gaussian rectangles; proof criterion required; Python standard library",
+    "skill": "ni:///sha-256;1dFuXa6VAwNhnqd3HOsUc2pSCGO2AoOt1cOT2N62tLA",
+    "title": "Repeat inherited rational certificates"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;1dFuXa6VAwNhnqd3HOsUc2pSCGO2AoOt1cOT2N62tLA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;CeU-v9wD583oso1q0Mqkvc03HeiRkBJ4BDfh-_Q6oK0",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    }
+  ]
+}

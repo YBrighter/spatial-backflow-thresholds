@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;jaOqooMTY-3tVfMe7gPm3AFzvl8vy_uL41SiiTxNDPU",
+    "mediaType": "text/markdown",
+    "scope": "Section 1: 0<a<b<infinity; normalized nonnegative L1 flux weight; mu>0, homogeneous isotropic lossless y-invariant TE, k>b, positive longitudinal branch; inertia but not eigenvalues under power normalization.",
+    "source": {
+      "access": "available",
+      "locator": "claims/M2.md"
+    },
+    "title": "Corrected positive-band scalar and ideal TE model"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;jaOqooMTY-3tVfMe7gPm3AFzvl8vy_uL41SiiTxNDPU",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;23DI1xGKaES0YWIwadgUjCw5R__H4X-bqH3tH2c_BHs",
+      "kind": "record"
+    }
+  ]
+}

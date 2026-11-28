@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;wih9mpwe9l_8C3oji1qhQ80q5CxGOfP8xZ3q9TTJ9VQ",
+    "mediaType": "text/markdown",
+    "scope": "Not a replayable evaluator; no adoption",
+    "source": {
+      "access": "available",
+      "locator": "POLICY.md"
+    },
+    "title": "Local declaration of pending adoption"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;wih9mpwe9l_8C3oji1qhQ80q5CxGOfP8xZ3q9TTJ9VQ",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;cE_BILI-zKdkF15a3tUd_2yG9TkOHQmixjvagjb9nHE",
+      "kind": "record"
+    }
+  ]
+}

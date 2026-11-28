@@ -1,0 +1,2 @@
+# Candidate status policy (declared view only)
+The P11 editorial record set is a release candidate and none of its new scientific records is independently reviewed or adopted. An inherited review outcome on another NI is not an approval of these versions. The operator has not authorized licensing or publication. This is a local declaration of present state, not a replayable adoption algorithm. No automated adoption decision. Human decision and any new review remain separate.

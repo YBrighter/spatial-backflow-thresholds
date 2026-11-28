@@ -1,0 +1,5 @@
+# Corrected positive-band scalar and ideal TE model
+
+Section 1: 0<a<b<infinity; normalized nonnegative L1 flux weight; mu>0, homogeneous isotropic lossless y-invariant TE, k>b, positive longitudinal branch; inertia but not eigenvalues under power normalization.
+
+See manuscript/MATHEMATICS.md for full hypotheses, theorem and proof. See PROVENANCE.md for exact historical contribution and evidence boundaries. Newly registered editorial asset, no independent review of this NI.

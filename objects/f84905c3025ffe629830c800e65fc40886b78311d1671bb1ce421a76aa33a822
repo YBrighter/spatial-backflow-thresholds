@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;m_YH0rBprUNA7835U9Ie10ryPdZPT0FzotXsGzcUuTs",
+    "mediaType": "text/plain",
+    "scope": "Four exact sign/enclosure tests and one Gaussian witness; no new scientific review",
+    "source": {
+      "access": "available",
+      "locator": "evidence/run.log"
+    },
+    "title": "P11 actual packaging reproduction log"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;m_YH0rBprUNA7835U9Ie10ryPdZPT0FzotXsGzcUuTs",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;k5LtHt4p406bZPR6PVxa99e-3IlGsBB7k7fZniLqLvw",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;CeU-v9wD583oso1q0Mqkvc03HeiRkBJ4BDfh-_Q6oK0",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AuMsupKMTUBmov4RmifDSPLuv4PDxRLcSgBUiKiHdMQ",
+      "kind": "record"
+    }
+  ]
+}
